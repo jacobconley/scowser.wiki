@@ -3,14 +3,15 @@ For the time being, this page serves as a place to collect my thoughts on what s
 General use cases
 ---
 
-* Blog
-* Forum
-* Wiki 
+* Basic personal / company site
+* Forum / blog
+* Wiki - Freeside would benefit greatly from combining this with their site! 
 
 
 Node types
 ---
 
+* Ad-hoc web page 
 * Blog post, possibly series of posts
 * Forums: Categories/subforums -> Threads -> Posts 
 
