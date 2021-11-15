@@ -20,10 +20,15 @@ Node types
 Fragment types 
 ---
 
-Basic
+**Primitives**
 
 * Plain text
 * Markdown
+* Images or whatever (See Issue #6)
+
+**Composites**
+
+Basic fragments
 * Various flavors of image w/ column/wrapping alignments
 
 Post fragments
