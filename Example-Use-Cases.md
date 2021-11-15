@@ -26,7 +26,7 @@ Fragment types
 * Markdown
 * Images or whatever (See Issue #6)
 
-**Composites**
+**Others** - what do we call these?  They're not necessarily all composites
 
 Basic fragments
 * Various flavors of image w/ column/wrapping alignments
