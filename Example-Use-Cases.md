@@ -12,6 +12,7 @@ Node types
 ---
 
 * Ad-hoc web page 
+* Gallery: img w desc
 * Blog post, possibly series of posts
 * Forums: Categories/subforums -> Threads -> Posts 
 
