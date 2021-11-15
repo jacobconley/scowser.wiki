@@ -25,6 +25,7 @@ Basic
 * Plain text
 * Markdown
 * Various flavors of image w/ column/wrapping alignments
+* Tabular data
 
 Post fragments
 
